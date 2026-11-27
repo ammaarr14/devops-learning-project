@@ -36,5 +36,10 @@
 - `ss -tuln` - Displays listening network ports.
 - `nc` - Tests network connections.
 
+## Linux Process Management
+- 'ps' - Shows processes with their ids.
+- 'top' - Shows running projects and tracks them.
+- 'kill' - Used to kill running processes or end them.
+
 ## Why Linux Matters in DevOps
 Linux is widely used in servers, cloud infrastructure, and deployment environments. DevOps engineers use Linux to manage servers, monitor processes, troubleshoot issues, and automate tasks.
