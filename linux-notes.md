@@ -38,7 +38,7 @@
 
 ## Linux Process Management
 - 'ps' - Shows processes with their ids.
-- 'top' - Shows running projects and tracks them.
+- 'top' - Shows running processes and tracks them.
 - 'kill' - Used to kill running processes or end them.
 
 ## Why Linux Matters in DevOps
